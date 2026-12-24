@@ -1,3 +1,5 @@
+[English](README_EN.md) | 简体中文
+
 # Advanced Coach NowPlaying
 
 **CoachNowPlaying 的非官方 Now Playing 定制分支**（unofficial fork of
@@ -11,7 +13,8 @@
 
 > 原项目：<https://github.com/videtess/CoachNowPlaying>  
 > 更早的来源：EtsNowPlaying（作者 jxhnch）<https://github.com/jxhnch/EtsNowPlaying>  
-> 本分支基于 CoachNowPlaying v0.3.0。
+> 本分支基于 CoachNowPlaying v0.3.0。  
+> 项目地址：<https://github.com/Zengga/Advanced-Coach-NowPlaying>（GitHub） · <https://gitee.com/Caiji1281/acnp>（Gitee 镜像）
 
 > 本分支为非官方衍生版本，与 CoachNowPlaying 上游作者（videtess、jxhnch）没有隶属或背书关系，
 > 不是上游官方版本。项目显示名为 **Advanced Coach NowPlaying**；为兼容已有安装，
