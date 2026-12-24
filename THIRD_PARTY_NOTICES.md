@@ -1,7 +1,7 @@
 # Third-party notices
 
-CoachNowPlaying and its fork include the following third-party code. Their licenses apply to
-those parts.
+CoachNowPlaying and its unofficial fork Advanced Coach NowPlaying include the following third-party
+code. Their licenses apply to those parts.
 
 | Component | Location | License |
 |---|---|---|
@@ -13,5 +13,5 @@ The plugin additionally uses these Windows components at run time: Direct3D 11, 
 DirectWrite, WIC, WinHTTP, the Windows Runtime media control APIs, and Windows
 GDI/USER system DLLs. No other libraries are linked.
 
-The original CoachNowPlaying / EtsNowPlaying code is MIT licensed; see `LICENSE`. This fork's
-modifications are distributed under the same MIT License.
+The original CoachNowPlaying / EtsNowPlaying code is MIT licensed; see `LICENSE`. Advanced Coach
+NowPlaying's modifications are distributed under the same MIT License.

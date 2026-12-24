@@ -1,4 +1,7 @@
-# CoachNowPlaying（Now Playing 定制版）
+# Advanced Coach NowPlaying
+
+**CoachNowPlaying 的非官方 Now Playing 定制分支**（unofficial fork of
+[CoachNowPlaying](https://github.com/videtess/CoachNowPlaying)）。
 
 适用于《欧洲卡车模拟 2》（Coaches DLC）与 Steam 创意工坊 mod
 **CarPlay-Style Infotainment for Coaches** 的插件。
@@ -9,6 +12,10 @@
 > 原项目：<https://github.com/videtess/CoachNowPlaying>  
 > 更早的来源：EtsNowPlaying（作者 jxhnch）<https://github.com/jxhnch/EtsNowPlaying>  
 > 本分支基于 CoachNowPlaying v0.3.0。
+
+> 本分支为非官方衍生版本，与 CoachNowPlaying 上游作者（videtess、jxhnch）没有隶属或背书关系，
+> 不是上游官方版本。项目显示名为 **Advanced Coach NowPlaying**；为兼容已有安装，
+> DLL 文件名与配置目录仍沿用 `CoachNowPlaying`。
 
 ## 我们完成了什么
 
@@ -40,6 +47,9 @@
 5. 设置文件位于
    `Documents\Euro Truck Simulator 2\CoachNowPlaying\CoachNowPlaying.ini`，
    首次启动时会自动补充 `[nowplaying]` 设置项。
+
+> 本分支的 DLL 文件名和配置目录沿用上游的 `CoachNowPlaying`，不随项目显示名改变，
+> 因此可以直接覆盖旧版并保留原有设置。请仍然只保留一个 `CoachNowPlaying.dll`。
 
 ## 设置
 
@@ -82,14 +92,14 @@ pacman -S mingw-w64-x86_64-cppwinrt
 
 ## 版本说明
 
-本项目基于 **CoachNowPlaying v0.3.0**，不是上游最新的 v0.9.0。
+本分支（Advanced Coach NowPlaying）基于 **CoachNowPlaying v0.3.0**，不是上游最新的 v0.9.0。
 上游 v0.9.0 的乘客电视、语音报站、开机动画、车牌等功能，本版本不包含。
 
 ## 许可与致谢
 
 原版 CoachNowPlaying 与 EtsNowPlaying 代码采用 MIT 协议，
 Copyright (c) 2026 jxhnch，详见 [LICENSE](LICENSE)。
-本分支的修改同样以 MIT 协议发布，Copyright (c) 2026 Anny Lin。
+本分支（Advanced Coach NowPlaying）的修改同样以 MIT 协议发布，Copyright (c) 2026 Anny Lin。
 
 `third_party/` 中的第三方组件保留各自的许可，详见
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
