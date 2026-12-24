@@ -1,0 +1,8 @@
+build/
+bin/
+build-mingw/
+*.zip
+*.dll
+*.o
+*.obj
+*.exe
