@@ -1,25 +1,15 @@
 English | [简体中文](README.md)
 
-# Advanced Coach NowPlaying
-
-**Unofficial Now Playing fork of [CoachNowPlaying](https://github.com/videtess/CoachNowPlaying).**
+# Advanced Coach Now Playing
 
 An add-on plugin for *Euro Truck Simulator 2* (Coaches DLC) and the Steam Workshop mod
-**CarPlay-Style Infotainment for Coaches**.
+**CoachNowPlaying · Coach CarPlay — 高级客车 CarPlay**.
 
-This fork builds on the original CoachNowPlaying and integrates the local **Now Playing**
-desktop service: the in-game screen shows full song information, cover art, lyrics and
-playback progress.
+The plugin integrates the local Now Playing desktop service
+([GitHub](https://github.com/Widdit/now-playing-service) · [Gitee](https://gitee.com/widdit/now-playing)):
+the in-game screen shows full song information, cover art, lyrics and playback progress.
 
-> Upstream project: <https://github.com/videtess/CoachNowPlaying>  
-> Earlier origin: EtsNowPlaying by jxhnch <https://github.com/jxhnch/EtsNowPlaying>  
-> This fork is based on CoachNowPlaying v0.3.0.  
-> Project: <https://github.com/Zengga/Advanced-Coach-NowPlaying> (GitHub) · <https://gitee.com/Caiji1281/acnp> (Gitee mirror)
-
-> This is an unofficial derivative. It is not affiliated with or endorsed by the
-> CoachNowPlaying upstream authors (videtess, jxhnch), and it is not an official upstream
-> release. The project is displayed as **Advanced Coach NowPlaying**; for compatibility with
-> existing installations, the DLL filename and config folder still use `CoachNowPlaying`.
+> Project: [GitHub](https://github.com/Zengga/Advanced-Coach-NowPlaying) · [Gitee](https://gitee.com/Caiji1281/acnp)
 
 ## What we added
 
@@ -34,16 +24,17 @@ playback progress.
   switch, translation switch and lyric display delay.
 - MSYS2 / MinGW build support.
 
-The original radio information, Windows media information, cover lookup and station logos
-are still available.
+Radio information, Windows media information, cover lookup and station logos remain available.
 
 ## Requirements
 
 - Windows 10/11 x64
 - Euro Truck Simulator 2 1.62.x with the Coaches DLC installed
-- Steam Workshop mod **CarPlay-Style Infotainment for Coaches** subscribed
-- Optional: the local **Now Playing** desktop service running (default
-  `http://127.0.0.1:9863`). Without it, the plugin still works with radio and Windows media
+- Steam Workshop mod **CoachNowPlaying · Coach CarPlay — 高级客车 CarPlay** subscribed
+- Optional: the local Now Playing desktop service running (default `http://127.0.0.1:9863`;
+  [GitHub](https://github.com/Widdit/now-playing-service) ·
+  [Gitee](https://gitee.com/widdit/now-playing)).
+  Without it, the plugin still works with radio and Windows media
   information, but does not show the lyrics provided by the service.
 
 ## Installation
@@ -57,9 +48,9 @@ are still available.
    `Documents\Euro Truck Simulator 2\CoachNowPlaying\CoachNowPlaying.ini`;
    the `[nowplaying]` section is added automatically on first start.
 
-> The DLL filename and config folder keep the upstream `CoachNowPlaying` name and do not
-> follow the project display name. You can therefore overwrite an older version and keep your
-> existing settings. Still keep only one `CoachNowPlaying.dll`.
+> The DLL filename and config folder keep the `CoachNowPlaying` name and do not follow the
+> project display name. You can therefore overwrite an older version and keep your existing
+> settings. Still keep only one `CoachNowPlaying.dll`.
 
 ## Settings
 
@@ -100,18 +91,15 @@ pacman -S mingw-w64-x86_64-cppwinrt
 
 Output: `build-mingw\CoachNowPlaying.dll`.
 
-## Version notes
-
-This fork (Advanced Coach NowPlaying) is based on **CoachNowPlaying v0.3.0**, not on the
-latest upstream v0.9.0. The passenger TV, voice announcements, start-up animation, number
-plate and other features of upstream v0.9.0 are not included.
-
 ## License and credits
 
 The original CoachNowPlaying and EtsNowPlaying code is MIT licensed,
 Copyright (c) 2026 jxhnch; see [LICENSE](LICENSE).
-Modifications in this fork (Advanced Coach NowPlaying) are released under the same MIT
+Modifications in this project (Advanced Coach Now Playing) are released under the same MIT
 License, Copyright (c) 2026 Anny Lin.
+
+Thanks to the Now Playing desktop service for the song information, lyrics and cover API:
+[GitHub](https://github.com/Widdit/now-playing-service) · [Gitee](https://gitee.com/widdit/now-playing).
 
 Third-party components under `third_party/` keep their own licenses; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

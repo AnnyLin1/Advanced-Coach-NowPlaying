@@ -1,24 +1,15 @@
 [English](README_EN.md) | 简体中文
 
-# Advanced Coach NowPlaying
-
-**CoachNowPlaying 的非官方 Now Playing 定制分支**（unofficial fork of
-[CoachNowPlaying](https://github.com/videtess/CoachNowPlaying)）。
+# Advanced Coach Now Playing
 
 适用于《欧洲卡车模拟 2》（Coaches DLC）与 Steam 创意工坊 mod
-**CarPlay-Style Infotainment for Coaches** 的插件。
+**CoachNowPlaying · Coach CarPlay — 高级客车 CarPlay** 的插件。
 
-本版本在原版 CoachNowPlaying 的基础上，集成了本机 **Now Playing** 桌面服务：
+插件集成本机 Now Playing 桌面服务（[GitHub](https://github.com/Widdit/now-playing-service) ·
+[Gitee](https://gitee.com/widdit/now-playing)）：
 在车内屏幕显示完整的歌曲信息、封面、歌词和播放进度。
 
-> 原项目：<https://github.com/videtess/CoachNowPlaying>  
-> 更早的来源：EtsNowPlaying（作者 jxhnch）<https://github.com/jxhnch/EtsNowPlaying>  
-> 本分支基于 CoachNowPlaying v0.3.0。  
-> 项目地址：<https://github.com/Zengga/Advanced-Coach-NowPlaying>（GitHub） · <https://gitee.com/Caiji1281/acnp>（Gitee 镜像）
-
-> 本分支为非官方衍生版本，与 CoachNowPlaying 上游作者（videtess、jxhnch）没有隶属或背书关系，
-> 不是上游官方版本。项目显示名为 **Advanced Coach NowPlaying**；为兼容已有安装，
-> DLL 文件名与配置目录仍沿用 `CoachNowPlaying`。
+> 项目地址：[GitHub](https://github.com/Zengga/Advanced-Coach-NowPlaying) · [Gitee](https://gitee.com/Caiji1281/acnp)
 
 ## 我们完成了什么
 
@@ -29,14 +20,16 @@
 - 新增 `[nowplaying]` 设置项：启用开关、服务地址、刷新间隔、歌词开关、翻译开关和歌词显示延迟。
 - 提供 MSYS2 / MinGW 构建方式。
 
-原版的电台信息、Windows 媒体信息、封面查找、电台台标等功能继续保留。
+电台信息、Windows 媒体信息、封面查找、电台台标等功能继续保留。
 
 ## 使用前提
 
 - Windows 10/11 x64
 - 《欧洲卡车模拟 2》1.62.x，已安装 Coaches DLC
-- 已订阅 Steam 创意工坊 mod **CarPlay-Style Infotainment for Coaches**
-- 可选：本机运行 **Now Playing** 桌面服务（默认地址 `http://127.0.0.1:9863`）。
+- 已订阅 Steam 创意工坊 mod **CoachNowPlaying · Coach CarPlay — 高级客车 CarPlay**
+- 可选：本机运行 Now Playing 桌面服务（默认地址 `http://127.0.0.1:9863`；
+  [GitHub](https://github.com/Widdit/now-playing-service) ·
+  [Gitee](https://gitee.com/widdit/now-playing)）。
   不运行该服务时，插件仍可使用电台和 Windows 媒体信息，但不显示服务提供的歌词。
 
 ## 安装
@@ -51,7 +44,7 @@
    `Documents\Euro Truck Simulator 2\CoachNowPlaying\CoachNowPlaying.ini`，
    首次启动时会自动补充 `[nowplaying]` 设置项。
 
-> 本分支的 DLL 文件名和配置目录沿用上游的 `CoachNowPlaying`，不随项目显示名改变，
+> DLL 文件名和配置目录沿用 `CoachNowPlaying`，不随项目显示名改变，
 > 因此可以直接覆盖旧版并保留原有设置。请仍然只保留一个 `CoachNowPlaying.dll`。
 
 ## 设置
@@ -93,16 +86,14 @@ pacman -S mingw-w64-x86_64-cppwinrt
 
 输出文件：`build-mingw\CoachNowPlaying.dll`。
 
-## 版本说明
-
-本分支（Advanced Coach NowPlaying）基于 **CoachNowPlaying v0.3.0**，不是上游最新的 v0.9.0。
-上游 v0.9.0 的乘客电视、语音报站、开机动画、车牌等功能，本版本不包含。
-
 ## 许可与致谢
 
 原版 CoachNowPlaying 与 EtsNowPlaying 代码采用 MIT 协议，
 Copyright (c) 2026 jxhnch，详见 [LICENSE](LICENSE)。
-本分支（Advanced Coach NowPlaying）的修改同样以 MIT 协议发布，Copyright (c) 2026 Anny Lin。
+本项目（Advanced Coach Now Playing）的修改同样以 MIT 协议发布，Copyright (c) 2026 Anny Lin。
+
+感谢 Now Playing 桌面服务提供歌曲信息、歌词和封面接口：
+[GitHub](https://github.com/Widdit/now-playing-service) · [Gitee](https://gitee.com/widdit/now-playing)。
 
 `third_party/` 中的第三方组件保留各自的许可，详见
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
