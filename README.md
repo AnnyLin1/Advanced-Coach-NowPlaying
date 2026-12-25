@@ -9,6 +9,8 @@
 [Gitee](https://gitee.com/widdit/now-playing)）：
 在车内屏幕显示完整的歌曲信息、封面、歌词和播放进度。
 
+![Now Playing 页面](docs/now-playing.jpg)
+
 > 项目地址：[GitHub](https://github.com/Zengga/Advanced-Coach-NowPlaying) · [Gitee](https://gitee.com/Caiji1281/acnp)
 
 ## 我们完成了什么

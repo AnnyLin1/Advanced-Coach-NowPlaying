@@ -9,6 +9,8 @@ The plugin integrates the local Now Playing desktop service
 ([GitHub](https://github.com/Widdit/now-playing-service) · [Gitee](https://gitee.com/widdit/now-playing)):
 the in-game screen shows full song information, cover art, lyrics and playback progress.
 
+![Now Playing page](docs/now-playing.jpg)
+
 > Project: [GitHub](https://github.com/Zengga/Advanced-Coach-NowPlaying) · [Gitee](https://gitee.com/Caiji1281/acnp)
 
 ## What we added
